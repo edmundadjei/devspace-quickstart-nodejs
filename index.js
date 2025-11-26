@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
     res.send(`
     <html>
         <head>
-            <title>DevSpace Demo</title>
+            <title>Ed's DevSpace Demo</title>
             <link rel="stylesheet" href="https://devspace.sh/css/quickstart.css">
         </head>
         <body>
@@ -21,7 +21,7 @@ app.get('/', (req, res) => {
                                 <li class="yellow"></li>
                                 <li class="blue"></li>
                             </ul>
-                            <li>Edit this text in <code>index.js</code> and save the file</li>
+                            <li>Edit this text in <code>index.js</code> and save the file - ED Plus hotloaded</li>
                             <li>Check the logs to see how DevSpace restarts your container</li>
                             <li>Reload browser to see the changes</li>
                         </ol>
